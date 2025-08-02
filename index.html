@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+        #output {
+            border: 1px solid;
+            padding: 10px;
+            margin-top: 15px;
+            min-height: 50px;
+        }
+        button {
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    
+    <h2>Live Text Editorwa</h2>
+
+    <input type="text" id="text-input" placheholder="Type something..."/>#
+    <button onclick="makeBold()">Bold</button>
+    <button onclick="makeRed()">Red</button>
+    <button onclick="increaseFont()">A+</button>
+    <button onclick="decreaseFont()">A-</button>
+
+    <div id="output"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
